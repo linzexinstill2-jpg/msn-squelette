@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "errors": [],
+  "scope": "Static closed display model and named numerical samples only. Contacts are identified against design interfaces, not a blanket assertion of zero coincident polygons. No flexible-body dynamics, clasp opening, hairspring simulation, continuous timing, or manufacturing claim.",
+  "evaluated_parts": 505,
+  "geometry_mismatch": [],
+  "same_cameras": true,
+  "size_mm": [
+    51.13600210839508,
+    71.19982866867547,
+    66.92810233434015
+  ],
+  "case_width_mm": 46.0,
+  "pairs": 157,
+  "dial": {
+    "H": 13,
+    "M": 48
+  },
+  "gear_pairs": 5,
+  "gear_poses": 31,
+  "gear_planar_samples": 121,
+  "gear_minimum_mm": 0.018146859989609163
+}
