@@ -4,7 +4,7 @@
 
 > AI-assisted procedural product modeling, Blender Python and geometry validation.
 
-[在线作品集 / Portfolio](https://msn-ai-portfolio.pages.dev/) · Blender 5.2 · Python · Shapely
+Blender 5.2 · Python · Shapely
 
 ![MSN Squelette silver render](docs/silver-hero.webp)
 
